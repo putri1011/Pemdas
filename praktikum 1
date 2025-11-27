@@ -1,0 +1,6 @@
+#contoh
+
+angka = 11
+
+str_1 =(angka)
+print(typr(str_1))
